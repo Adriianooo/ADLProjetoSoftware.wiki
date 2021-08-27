@@ -2,6 +2,8 @@
 > Diego Souza Lima Marques - TIA: 32039921
 > Lucas de Camargo Gonçalves - TIA: 32074964
 
+> ![image](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/Inserir_um_pouquinho_de_texto.png)
+
 > **1. O problema ou oportunidade percebida**
 
 > O objetivo de desenvolver qualquer software é tornar mais prático, acessível e viável alguma aplicação do mundo real. Em um mundo cada vez mais conectado virtualmente, e ainda isolado em uma pandemia, vários restaurantes acabaram sendo prejudicados e alguns até fechados. Tendo isso em vista, donos de restaurantes procuraram outras alternativas para vender seus produtos, e podem se beneficiar de um sistema on-line para entregar seus pratos para a casa dos clientes. Atualmente, existem vários pilares em aplicativos de delivery, como iFood, Rappi e Uber Eats. Porém, os seus aplicativos nem sempre são tão intuitivos, e muitas vezes acabam causando bugs ao usuário, promoções que não funcionam, entregas erradas. Muito disso se dá por uma má comunicação entre as partes envolvidas, o que torna necessário um planejamento bom e um software de qualidade. O intuito do nosso projeto é fazer uma comunicação eficiente entre todos envolvidos (restaurante, entregador, consumidor) para um restaurante específico, cortando os problemas de comunicação e confusão que existem em aplicativos que abrangem várias redes diferentes. O desenvolvimento desse software será semelhante ao “Méqui” do McDonalds (com promoções, descontos, ofertas), mas irá incluir o delivery em si no aplicativo, almejando que outras redes restaurantes entrem em contato com a gente para a modelagem e produção de um software de delivery.
