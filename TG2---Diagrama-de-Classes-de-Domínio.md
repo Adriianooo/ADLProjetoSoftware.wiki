@@ -1,4 +1,4 @@
-> ![Screenshot] (https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG2_-_Diagrama_de_classes_de_dominio.drawio.png)
+> ![screenshot] (https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG2_-_Diagrama_de_classes_de_dominio.drawio.png)
 > Observações:
 > - Como não vimos generalização ainda, não especificamos a função do funcionário, incluindo chefs, cozinheiros, atendentes, garçons, etc. Por isso, colocamos uma função ‘aplicarFuncao()’, que é mais genérica, mas que deveria existir especialmente em uma classe hierárquica.
 > - Colocamos arbitrariamente um limite de 5 fornecedores para o estabelecimento.
