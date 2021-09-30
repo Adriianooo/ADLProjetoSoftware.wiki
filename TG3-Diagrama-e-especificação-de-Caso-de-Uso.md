@@ -6,3 +6,10 @@
 
 > ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3_.png)
 
+>## Especificações de caso de uso:
+>### Realizar pedido
+>### Informar saída
+
+> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3_Caso1.png)
+
+
