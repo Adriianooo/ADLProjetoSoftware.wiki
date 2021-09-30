@@ -8,9 +8,9 @@
 
 >## Especificações de caso de uso:
 >### Realizar Pedido
-> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3_Caso1.png)
+> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3__.png)
 
 >### Informar Saída
-> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3_Caso2.png)
+> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3___.png)
 
 
