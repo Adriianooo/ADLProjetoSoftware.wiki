@@ -4,5 +4,5 @@
 
 >##  Diagrama de caso de uso:
 
-> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3.png)
+> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3_.png)
 
