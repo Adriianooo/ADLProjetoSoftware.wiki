@@ -4,13 +4,13 @@
 
 >##  Diagrama de caso de uso:
 
-> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3_.png)
+> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3Imagem1.png)
 
 >## Especificações de caso de uso:
 >### Realizar Pedido
-> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3__.png)
+> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3Imagem2.png)
 
 >### Informar Saída
-> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3___.png)
+> ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG3Imagem3.png)
 
 
