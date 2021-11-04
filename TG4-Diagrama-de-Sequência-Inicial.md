@@ -5,3 +5,5 @@
 >##  Diagrama de sequência inicial para o caso de uso "Realizar Pedido":
 
 > ![ScreenShot](https://github.com/Adriianooo/ADLProjetoSoftware/blob/master/TG4_-_Diagrama_de_sequencia.drawio.png)
+
+>#  Observações:
